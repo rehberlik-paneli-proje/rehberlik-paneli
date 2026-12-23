@@ -1,0 +1,7 @@
+.gradle/
+build/
+local.properties
+.idea/
+app/src/main/assets/www/ort/
+*.bin
+*.apk
