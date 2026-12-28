@@ -8,7 +8,7 @@
 
 ## Klasörler
 
-- `docs/`: Tarayıcıda açılan tanıtım sürümü. Örnek verilerle çalışır; model dosyası yüklenmeden yeni çizim için yapay zeka tahmini üretmez.
+- `index.html`, `cekirdek.js`, `uygulama.js`: Tarayıcıda açılan tanıtım sürümü. Örnek verilerle çalışır; model dosyası yüklenmeden yeni çizim için yapay zeka tahmini üretmez.
 - `app.zip`: Android uygulamasının kaynak kodu.
 
 ## APK
