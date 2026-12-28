@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Rehberlik Paneli</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6F5F1,#12191B);--kart:light-dark(#fff,#1B2528);--ink:light-dark(#1F2A33,#E9EEED);--soluk:light-dark(#5B6670,#A3B0B3);--cizgi:light-dark(#E0DDD3,#33424A);--ana:light-dark(#0F766E,#2FA89C);--anaU:light-dark(#fff,#06201D);--acik:light-dark(#E2F1EE,#17393A);--acikI:light-dark(#0A4440,#BDE6E0);--tur:light-dark(#C75E1B,#F09A5E);--turA:light-dark(#FDEBD8,#46290F);--turI:light-dark(#8A3210,#FFD0AA);--mavA:light-dark(#DBEAFE,#1B3252);--mavI:light-dark(#1E40AF,#BAD4FF);--morA:light-dark(#EDE9FE,#352B57);--morI:light-dark(#5B21B6,#D6CBFF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.15;margin:0}h1{font-size:32px}h2{font-size:21px}h3{font-size:17px}p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}a{color:var(--ana)}
+button,.dg{min-height:44px;padding:0 16px;border:1px solid var(--cizgi);border-radius:10px;background:var(--kart);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+button.ana,.dg.ana{background:var(--ana);border-color:var(--ana);color:var(--anaU)}button.duz{border:0;background:none;color:var(--ana);padding:0 8px}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+input:not([type=checkbox]):not([type=file]),select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--cizgi);border-radius:10px;background:var(--kart)}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+header{background:var(--kart);border-bottom:1px solid var(--cizgi)}
+.ic{max-width:1280px;margin:auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.marka{display:flex;gap:10px;align-items:center;font:700 19px 'Space Grotesk',sans-serif;color:var(--ink);text-decoration:none}nav{display:flex;gap:4px;margin-left:auto}nav a{padding:11px 14px;border-radius:10px;font-weight:600;color:var(--soluk);text-decoration:none}nav a.on{background:var(--acik);color:var(--acikI)}
+main{max-width:1280px;margin:auto;padding:22px 20px 48px;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:20px}
+.s{color:var(--soluk);font-size:14px}.sat{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ara{justify-content:space-between}.y{display:grid;gap:12px;align-content:start;grid-template-columns:minmax(0,1fr)}
+.iki{display:grid;gap:18px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:start}@media(max-width:900px){.iki{grid-template-columns:minmax(0,1fr)}}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.kp b{display:block;font:700 30px 'Space Grotesk',sans-serif}@media(max-width:700px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}.kp .kart{padding:14px}h1{font-size:27px}}
+.cip{font-size:13px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--acik);color:var(--acikI)}.cip.ton{background:var(--turA);color:var(--turI)}.cip.evre{background:var(--mavA);color:var(--mavI)}.cip.ani{background:var(--morA);color:var(--morI)}
+.av{width:42px;height:42px;border-radius:50%;background:var(--acik);color:var(--acikI);display:grid;place-items:center;font-weight:700;flex:none}
+.ogr{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--cizgi)}.ogr>div:nth-child(2){flex:1 1 210px}
+.grafik{display:flex;gap:8px;height:190px;align-items:stretch}.grafik>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px;color:var(--soluk)}.grafik i{display:block;border-radius:6px 6px 0 0;background:var(--ana)}.grafik i.d{background:var(--tur)}
+.serit{display:flex;gap:12px;overflow-x:auto;padding:4px 2px 10px}.ciz{flex:0 0 148px;border:0;padding:0;background:none;display:grid;gap:6px;text-align:left;font-weight:400;font-size:13px;align-content:start;justify-content:stretch}.ciz img{width:148px;height:111px;object-fit:cover;border-radius:10px;border:1px solid var(--cizgi);background:#fff}
+.cub{height:10px;border-radius:5px;background:var(--cizgi);overflow:hidden}.cub i{display:block;height:100%;background:var(--ana)}.cub i.d{background:var(--tur)}.cub i.o{background:var(--soluk)}
+.uy{background:var(--turA);color:var(--turI);border-radius:12px;padding:13px 15px;font-size:15px}.oz{background:var(--acik);color:var(--acikI);border-color:transparent}.kut{background:var(--bg);border-radius:10px;padding:12px 14px}
+ul,ol{margin:0;padding-left:20px;display:grid;gap:7px}.plan{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding:8px 0;border-top:1px solid var(--cizgi)}.plan label{display:flex;flex:1 1 240px;align-items:center;gap:12px;font-size:16px;font-weight:400;min-height:44px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--ana);flex:none}
+.renk{width:44px;min-height:44px;padding:0}.renk.on{outline:3px solid var(--ink);outline-offset:2px}
+.cark{width:170px;height:170px;border-radius:50%;flex:none}.pr{width:100%;max-height:260px;object-fit:contain;background:#fff;border:1px solid var(--cizgi);border-radius:12px}
+dialog{width:min(620px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:18px;padding:22px;background:var(--kart);color:var(--ink)}dialog::backdrop{background:#0009}
+.iki2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.uc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.uc button{padding:4px;font-size:14px}.uc .on{background:var(--acik);border-color:var(--ana);color:var(--acikI)}
+#bil{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;max-width:calc(100vw - 32px);z-index:9}#bil:empty{display:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="ic"><a class="marka" href="#sinif"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="var(--ana)" stroke-width="2.5"/><path d="M16 6l3 10-3 10-3-10z" fill="var(--ana)"/></svg>Rehberlik Paneli</a><nav><a href="#sinif">Sınıf</a><a href="#model">Model ve veri</a></nav></div></header>
+<main id="ana"><p>Açılıyor…</p></main><dialog id="dlg" aria-label="Form"></dialog><div id="bil" role="status"></div>
+<script src="cekirdek.js"></script><script src="uygulama.js"></script>
+</body></html>
