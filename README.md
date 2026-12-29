@@ -16,3 +16,13 @@
 Her yüklemede GitHub Actions APK'yı derler: **Actions → son çalışma → Artifacts → RehberlikPaneli-apk**.
 
 Uygulama ilk açıldığında **Model ve veri → Model dosyası seç** ile model dosyası bir kez seçilir.
+
+## Android paketini indirme
+
+1. Üstteki **Actions** sekmesini açın ve soldan **APK derle** iş akışını seçin.
+2. En üstteki yeşil işaretli çalışmaya tıklayın.
+3. Sayfanın altındaki **Artifacts** bölümünden paketi indirin. (GitHub'a giriş yapmak gerekir.)
+4. İnen zip dosyasını açın, içindeki `.apk` dosyasını Android telefona kurun.
+
+Paket telefonlarda kapsamlı olarak denenmemiştir. Kurulum gerektirmeyen web tanıtımı:
+https://rehberlik-paneli-proje.github.io/rehberlik-paneli/
